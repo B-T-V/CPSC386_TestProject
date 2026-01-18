@@ -1,0 +1,57 @@
+# ======================
+# Unity generated files
+# ======================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# ======================
+# OS generated files
+# ======================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ======================
+# Visual Studio / VS Code
+# ======================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ======================
+# Rider
+# ======================
+.idea/
+
+# ======================
+# Unity meta / cache
+# ======================
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+
+# ======================
+# Crash reports
+# ======================
+sysinfo.txt
+
+# ======================
+# Build artifacts
+# ======================
+*.apk
+*.aab
+*.unitypackage
